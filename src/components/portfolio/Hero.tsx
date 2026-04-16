@@ -106,9 +106,9 @@ export const Hero = () => {
               <div className="absolute -inset-4 bg-gradient-primary rounded-3xl blur-2xl opacity-30 animate-pulse-glow" />
               <div className="relative glass-card p-6 mono text-sm">
                 <div className="flex items-center gap-2 pb-4 border-b border-border/50">
-                  <span className="w-3 h-3 rounded-full bg-red-500/80" />
-                  <span className="w-3 h-3 rounded-full bg-yellow-500/80" />
-                  <span className="w-3 h-3 rounded-full bg-green-500/80" />
+                  <span className="w-3 h-3 rounded-full" style={{ background: "hsl(0 70% 60%)" }} />
+                  <span className="w-3 h-3 rounded-full" style={{ background: "hsl(45 90% 60%)" }} />
+                  <span className="w-3 h-3 rounded-full" style={{ background: "hsl(140 60% 55%)" }} />
                   <span className="text-xs text-muted-foreground ml-3">~/raj-soni — zsh</span>
                 </div>
                 <div className="pt-4 space-y-2 text-xs sm:text-sm leading-relaxed">
