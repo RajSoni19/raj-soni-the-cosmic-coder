@@ -123,7 +123,7 @@ export const Hero = () => {
   "honors": "🥇 Gold Medalist"
 }`}</pre>
                   <p><span className="text-primary">$</span> <span className="text-muted-foreground">status</span></p>
-                  <p className="pl-3 text-green-400">● Available · Open to relocate<span className="animate-blink">_</span></p>
+                  <p className="pl-3 text-primary">● Available · Open to relocate<span className="animate-blink">_</span></p>
                 </div>
               </div>
             </div>
