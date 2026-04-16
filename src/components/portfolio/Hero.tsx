@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { ArrowDown, Github, Linkedin, Mail, MapPin } from "lucide-react";
+import { ArrowDown, Download, Github, Linkedin, Mail, MapPin } from "lucide-react";
 import nebula from "@/assets/hero-nebula.jpg";
 
 const roles = ["Full Stack Developer", "MERN Specialist", "AI Builder", "Problem Solver"];
@@ -80,6 +80,14 @@ export const Hero = () => {
                 className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full glass hover:border-primary/50 transition-all font-medium"
               >
                 Get In Touch
+              </a>
+              <a
+                href="/raj-soni-resume.pdf"
+                download
+                className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full glass hover:border-primary/50 transition-all font-medium"
+              >
+                <Download className="w-4 h-4" />
+                Resume
               </a>
             </div>
 

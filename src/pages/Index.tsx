@@ -1,4 +1,5 @@
 import { useReveal } from "@/hooks/useReveal";
+import { SplashScreen } from "@/components/portfolio/SplashScreen";
 import { Navbar } from "@/components/portfolio/Navbar";
 import { Hero } from "@/components/portfolio/Hero";
 import { About } from "@/components/portfolio/About";
@@ -13,6 +14,7 @@ const Index = () => {
 
   return (
     <div className="min-h-screen bg-background text-foreground overflow-x-hidden">
+      <SplashScreen />
       <Navbar />
       <main>
         <Hero />
