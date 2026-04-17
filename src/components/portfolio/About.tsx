@@ -36,7 +36,7 @@ export const About = () => {
           <p className="section-eyebrow justify-center">01 — About Me</p>
           <h2 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold mt-4 tracking-tighter leading-[1.02]">
             Engineer by craft, <br className="hidden sm:block" />
-            <span className="text-gradient">creator by nature.</span>
+            <span className="serif italic font-normal text-gradient">creator by nature.</span>
           </h2>
         </div>
 
@@ -56,7 +56,7 @@ export const About = () => {
           <div className="lg:col-span-5 reveal lg:sticky lg:top-28 space-y-6">
             <p className="section-eyebrow">My Story</p>
             <h3 className="text-3xl md:text-4xl font-bold tracking-tight leading-tight">
-              Curious mind, <span className="text-gradient">relentless builder.</span>
+              Curious mind, <span className="serif italic font-normal text-gradient">relentless builder.</span>
             </h3>
             <div className="space-y-4 text-base md:text-lg text-muted-foreground leading-relaxed">
               <p>
@@ -95,7 +95,7 @@ export const About = () => {
           <div className="lg:col-span-7 reveal space-y-4">
             <p className="section-eyebrow">How I Build</p>
             <h3 className="text-3xl md:text-4xl font-bold tracking-tight leading-tight mb-6">
-              Four principles I <span className="text-gradient">live by.</span>
+              Four principles I <span className="serif italic font-normal text-gradient">live by.</span>
             </h3>
 
             <div className="grid sm:grid-cols-2 gap-4">

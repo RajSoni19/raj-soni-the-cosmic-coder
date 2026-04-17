@@ -52,7 +52,7 @@ export const Hero = () => {
                 Hello world, I am
               </p>
               <h1 className="text-[2.75rem] xs:text-5xl sm:text-6xl lg:text-8xl font-extrabold tracking-tighter leading-[0.95] animate-fade-in" style={{ animationDelay: "0.2s" }}>
-                Raj <span className="text-gradient animate-gradient">Soni.</span>
+                Raj <span className="serif italic font-normal text-gradient animate-gradient">Soni.</span>
               </h1>
               <h2 className="text-xl sm:text-3xl lg:text-4xl font-light text-muted-foreground animate-fade-in" style={{ animationDelay: "0.3s" }}>
                 I build{" "}

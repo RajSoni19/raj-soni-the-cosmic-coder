@@ -18,8 +18,8 @@ export const Skills = () => {
       <div className="container">
         <div className="max-w-2xl mb-10 md:mb-16 reveal">
           <p className="section-eyebrow">02 — Tech Stack</p>
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold mt-3 tracking-tight">
-            Tools I use to <span className="text-gradient">build the web.</span>
+          <h2 className="text-4xl sm:text-5xl lg:text-6xl mt-3 tracking-tight leading-[1.05]">
+            Tools I use to <span className="serif italic text-gradient">build the web.</span>
           </h2>
           <p className="text-muted-foreground mt-4 text-base sm:text-lg">
             A polyglot developer comfortable across the stack — from low-level data design to delightful interfaces.

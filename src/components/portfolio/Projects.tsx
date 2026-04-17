@@ -31,8 +31,8 @@ export const Projects = () => {
         <div className="flex flex-wrap items-end justify-between gap-4 sm:gap-6 mb-10 md:mb-16 reveal">
           <div className="max-w-2xl">
             <p className="section-eyebrow">04 — Selected Work</p>
-            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold mt-3 tracking-tight">
-              Projects I'm <span className="text-gradient">proud of.</span>
+            <h2 className="text-4xl sm:text-5xl lg:text-6xl mt-3 tracking-tight leading-[1.05]">
+              Projects I'm <span className="serif italic text-gradient">proud of.</span>
             </h2>
           </div>
           <a
