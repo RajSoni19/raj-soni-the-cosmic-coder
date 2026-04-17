@@ -33,8 +33,8 @@ export const Achievements = () => {
       <div className="container">
         <div className="max-w-2xl mb-10 md:mb-16 reveal">
           <p className="section-eyebrow">05 — Achievements</p>
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold mt-3 tracking-tight">
-            Recognition & <span className="text-gradient">awards.</span>
+          <h2 className="text-4xl sm:text-5xl lg:text-6xl mt-3 tracking-tight leading-[1.05]">
+            Recognition & <span className="serif italic text-gradient">awards.</span>
           </h2>
         </div>
 

@@ -58,7 +58,7 @@ export const Contact = () => {
               <p className="section-eyebrow">06 — Let's Talk</p>
               <h2 className="text-4xl sm:text-5xl md:text-6xl font-extrabold mt-4 tracking-tighter leading-[0.95]">
                 Have a project<br />
-                <span className="text-gradient">in mind?</span>
+                <span className="serif italic font-normal text-gradient">in mind?</span>
               </h2>
               <p className="text-muted-foreground text-base md:text-lg mt-6 max-w-md">
                 I'm currently open to full-time roles, internships and freelance collaborations. Drop a message — I usually reply within 24 hours.
