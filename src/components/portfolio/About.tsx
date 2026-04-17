@@ -1,11 +1,4 @@
-import { Code2, Cpu, Rocket, Sparkles, MapPin, GraduationCap, Trophy, Zap } from "lucide-react";
-
-const stats = [
-  { value: "15+", label: "Projects Shipped", Icon: Rocket },
-  { value: "3+", label: "Hackathon Wins", Icon: Trophy },
-  { value: "10+", label: "Technologies", Icon: Cpu },
-  { value: "∞", label: "Cups of Chai", Icon: Zap },
-];
+import { Code2, Cpu, Rocket, Sparkles, MapPin, GraduationCap } from "lucide-react";
 
 const principles = [
   {
@@ -57,39 +50,20 @@ export const About = () => {
           </div>
         </div>
 
-        {/* Stats strip */}
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6 mb-16 md:mb-24 reveal">
-          {stats.map(({ value, label, Icon }) => (
-            <div
-              key={label}
-              className="group relative glass-card p-5 md:p-7 text-center overflow-hidden"
-            >
-              <div className="absolute inset-0 bg-gradient-primary opacity-0 group-hover:opacity-10 transition-opacity" />
-              <Icon className="w-5 h-5 md:w-6 md:h-6 text-primary mx-auto mb-3 group-hover:scale-110 transition-transform" />
-              <div className="text-3xl md:text-5xl font-extrabold text-gradient tracking-tighter">
-                {value}
-              </div>
-              <div className="text-[10px] md:text-xs mono uppercase tracking-widest text-muted-foreground mt-2">
-                {label}
-              </div>
-            </div>
-          ))}
-        </div>
-
         {/* Two-column: Story + Principles */}
         <div className="grid lg:grid-cols-12 gap-10 lg:gap-16 items-start">
           {/* Story */}
           <div className="lg:col-span-5 reveal lg:sticky lg:top-28 space-y-6">
             <p className="section-eyebrow">My Story</p>
             <h3 className="text-3xl md:text-4xl font-bold tracking-tight leading-tight">
-              From a <span className="text-gradient">Gold Medal</span> to building AI products.
+              Curious mind, <span className="text-gradient">relentless builder.</span>
             </h3>
             <div className="space-y-4 text-base md:text-lg text-muted-foreground leading-relaxed">
               <p>
-                I started with a Diploma in IT at <span className="text-foreground font-medium">Parul University</span>, where I graduated as a <span className="text-primary font-semibold">🥇 Gold Medalist</span>. Now I'm pursuing my <span className="text-foreground font-medium">B.Tech in IT at Charusat University</span>, going deeper into systems, AI, and product design.
+                I'm currently pursuing my <span className="text-foreground font-medium">B.Tech in Information Technology at Charusat University</span>, diving deep into systems design, AI, and product engineering.
               </p>
               <p>
-                Along the way I've built <span className="text-foreground font-medium">PrepBridge</span> — an AI mock-interview engine — and <span className="text-foreground font-medium">Invenza</span>, a full inventory SaaS. I've competed in hackathons, mentored juniors, and shipped side projects almost every month.
+                I've built <span className="text-foreground font-medium">PrepBridge</span> — an AI mock-interview engine — and <span className="text-foreground font-medium">Invenza</span>, a full inventory SaaS. I compete in hackathons, mentor juniors, and ship side projects almost every month.
               </p>
               <p className="text-foreground italic">
                 Give me an idea — I'll give you a prototype by the weekend.
@@ -107,8 +81,8 @@ export const About = () => {
                 <div className="text-xs mono text-muted-foreground">B.Tech IT · '25</div>
               </div>
               <div className="flex items-center gap-3 p-3 rounded-xl glass">
-                <Trophy className="w-4 h-4 text-primary shrink-0" />
-                <div className="text-xs mono text-muted-foreground">Gold Medalist</div>
+                <Code2 className="w-4 h-4 text-primary shrink-0" />
+                <div className="text-xs mono text-muted-foreground">Full Stack + AI</div>
               </div>
               <div className="flex items-center gap-3 p-3 rounded-xl glass">
                 <Sparkles className="w-4 h-4 text-primary shrink-0" />
