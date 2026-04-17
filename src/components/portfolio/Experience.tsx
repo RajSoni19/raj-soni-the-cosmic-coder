@@ -33,19 +33,16 @@ const education = [
     degree: "B.Tech — Information Technology",
     school: "Charusat University, Anand",
     period: "2021 – 2025",
-    tags: ["CGPA: 8.5+", "IT Core", "AI Electives"],
   },
   {
     degree: "Diploma — Information Technology",
     school: "Parul University",
     period: "2018 – 2021",
-    tags: ["Gold Medalist", "Top of Batch", "Distinction"],
   },
   {
     degree: "Certifications",
     school: "NPTEL — IIT / IISc Programme",
     period: "Verified",
-    tags: ["DBMS", "DSA · Java", "Elite"],
   },
 ];
 
@@ -116,13 +113,6 @@ export const Experience = () => {
                       <span className="text-xs mono text-primary">{e.period}</span>
                     </div>
                     <p className="text-sm text-muted-foreground">{e.school}</p>
-                    <div className="flex flex-wrap gap-2 mt-4 pt-4 border-t border-border/50">
-                      {e.tags.map((t) => (
-                        <span key={t} className="text-[11px] mono px-2 py-1 rounded-md bg-primary/10 text-primary">
-                          {t}
-                        </span>
-                      ))}
-                    </div>
                   </div>
                 </div>
               ))}
