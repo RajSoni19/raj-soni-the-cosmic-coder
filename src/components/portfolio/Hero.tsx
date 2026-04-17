@@ -26,7 +26,7 @@ export const Hero = () => {
   }, [text, deleting, roleIdx]);
 
   return (
-    <section id="home" className="relative min-h-screen flex items-center overflow-hidden pt-32 pb-20">
+    <section id="home" className="relative min-h-screen flex items-center overflow-hidden pt-28 sm:pt-32 pb-16 sm:pb-20">
       {/* background */}
       <div className="absolute inset-0 grid-bg opacity-60" />
       <div
@@ -37,8 +37,8 @@ export const Hero = () => {
       <div className="absolute -bottom-40 -right-40 w-[600px] h-[600px] bg-accent/20 rounded-full blur-[140px] animate-float" style={{ animationDelay: "2s" }} />
 
       <div className="container relative z-10">
-        <div className="grid lg:grid-cols-12 gap-12 items-center">
-          <div className="lg:col-span-7 space-y-8">
+        <div className="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+          <div className="lg:col-span-7 space-y-6 sm:space-y-8">
             <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full glass animate-fade-in">
               <span className="relative flex w-2 h-2">
                 <span className="absolute inset-0 rounded-full bg-primary animate-ping opacity-75" />
@@ -51,10 +51,10 @@ export const Hero = () => {
               <p className="section-eyebrow animate-fade-in" style={{ animationDelay: "0.1s" }}>
                 Hello world, I am
               </p>
-              <h1 className="text-5xl sm:text-6xl lg:text-8xl font-extrabold tracking-tighter leading-[0.95] animate-fade-in" style={{ animationDelay: "0.2s" }}>
+              <h1 className="text-[2.75rem] xs:text-5xl sm:text-6xl lg:text-8xl font-extrabold tracking-tighter leading-[0.95] animate-fade-in" style={{ animationDelay: "0.2s" }}>
                 Raj <span className="text-gradient animate-gradient">Soni.</span>
               </h1>
-              <h2 className="text-2xl sm:text-3xl lg:text-4xl font-light text-muted-foreground animate-fade-in" style={{ animationDelay: "0.3s" }}>
+              <h2 className="text-xl sm:text-3xl lg:text-4xl font-light text-muted-foreground animate-fade-in" style={{ animationDelay: "0.3s" }}>
                 I build{" "}
                 <span className="text-foreground font-medium">
                   {text}
@@ -63,35 +63,35 @@ export const Hero = () => {
               </h2>
             </div>
 
-            <p className="text-lg text-muted-foreground max-w-xl leading-relaxed animate-fade-in" style={{ animationDelay: "0.4s" }}>
+            <p className="text-base sm:text-lg text-muted-foreground max-w-xl leading-relaxed animate-fade-in" style={{ animationDelay: "0.4s" }}>
               Crafting end-to-end web experiences with the MERN stack and AI. From scalable backends to pixel-perfect interfaces — I turn complex ideas into elegant, production-ready products.
             </p>
 
-            <div className="flex flex-wrap gap-4 animate-fade-in" style={{ animationDelay: "0.5s" }}>
+            <div className="flex flex-wrap gap-3 sm:gap-4 animate-fade-in" style={{ animationDelay: "0.5s" }}>
               <a
                 href="#projects"
-                className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-gradient-primary text-primary-foreground font-semibold btn-shine hover:scale-105 transition-transform shadow-elegant"
+                className="inline-flex items-center gap-2 px-5 sm:px-7 py-3 sm:py-3.5 rounded-full bg-gradient-primary text-primary-foreground text-sm sm:text-base font-semibold btn-shine hover:scale-105 transition-transform shadow-elegant"
               >
                 View My Work
                 <ArrowDown className="w-4 h-4" />
               </a>
               <a
                 href="#contact"
-                className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full glass hover:border-primary/50 transition-all font-medium"
+                className="inline-flex items-center gap-2 px-5 sm:px-7 py-3 sm:py-3.5 rounded-full glass hover:border-primary/50 transition-all text-sm sm:text-base font-medium"
               >
                 Get In Touch
               </a>
               <a
                 href="/raj-soni-resume.pdf"
                 download
-                className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full glass hover:border-primary/50 transition-all font-medium"
+                className="inline-flex items-center gap-2 px-5 sm:px-7 py-3 sm:py-3.5 rounded-full glass hover:border-primary/50 transition-all text-sm sm:text-base font-medium"
               >
                 <Download className="w-4 h-4" />
                 Resume
               </a>
             </div>
 
-            <div className="flex items-center gap-6 pt-4 animate-fade-in" style={{ animationDelay: "0.6s" }}>
+            <div className="flex items-center flex-wrap gap-4 sm:gap-6 pt-2 sm:pt-4 animate-fade-in" style={{ animationDelay: "0.6s" }}>
               <a href="https://github.com/RajSoni19/" target="_blank" rel="noreferrer" className="text-muted-foreground hover:text-primary transition-colors hover:scale-110 inline-block">
                 <Github className="w-5 h-5" />
               </a>
@@ -109,10 +109,10 @@ export const Hero = () => {
           </div>
 
           {/* Right - terminal card */}
-          <div className="lg:col-span-5 animate-scale-in" style={{ animationDelay: "0.4s" }}>
+          <div className="lg:col-span-5 animate-scale-in w-full max-w-full overflow-hidden" style={{ animationDelay: "0.4s" }}>
             <div className="relative">
               <div className="absolute -inset-4 bg-gradient-primary rounded-3xl blur-2xl opacity-30 animate-pulse-glow" />
-              <div className="relative glass-card p-6 mono text-sm">
+              <div className="relative glass-card p-4 sm:p-6 mono text-sm overflow-x-auto">
                 <div className="flex items-center gap-2 pb-4 border-b border-border/50">
                   <span className="w-3 h-3 rounded-full" style={{ background: "hsl(0 70% 60%)" }} />
                   <span className="w-3 h-3 rounded-full" style={{ background: "hsl(45 90% 60%)" }} />
