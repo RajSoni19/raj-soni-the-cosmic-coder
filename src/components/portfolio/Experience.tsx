@@ -52,8 +52,8 @@ export const Experience = () => {
       <div className="container">
         <div className="max-w-2xl mb-10 md:mb-16 reveal">
           <p className="section-eyebrow">03 — Journey</p>
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold mt-3 tracking-tight">
-            Where I've <span className="text-gradient">learned & built.</span>
+          <h2 className="text-4xl sm:text-5xl lg:text-6xl mt-3 tracking-tight leading-[1.05]">
+            Where I've <span className="serif italic text-gradient">learned & built.</span>
           </h2>
         </div>
 
