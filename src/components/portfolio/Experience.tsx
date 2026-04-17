@@ -33,33 +33,18 @@ const education = [
     degree: "B.Tech — Information Technology",
     school: "Charusat University, Anand",
     period: "2021 – 2025",
-    points: [
-      "Specializing in systems design, AI/ML, and full-stack product engineering.",
-      "Active member of coding clubs; consistent academic performer across semesters.",
-      "Built capstone projects integrating MERN stack with real-time and AI features.",
-    ],
     tags: ["CGPA: 8.5+", "IT Core", "AI Electives"],
   },
   {
     degree: "Diploma — Information Technology",
     school: "Parul University",
     period: "2018 – 2021",
-    points: [
-      "Awarded 🥇 Gold Medal for the highest academic performance across the IT batch.",
-      "Built strong foundations in DSA, DBMS, OOP, and web technologies.",
-      "Led multiple mini-projects in Java and web development during the program.",
-    ],
     tags: ["Gold Medalist", "Top of Batch", "Distinction"],
   },
   {
     degree: "Certifications",
     school: "NPTEL — IIT / IISc Programme",
     period: "Verified",
-    points: [
-      "NPTEL — Database Management Systems (DBMS) — Elite certified.",
-      "NPTEL — Data Structures & Algorithms with Java — Elite certified.",
-      "Continuously upskilling in System Design, Cloud (AWS), and AI engineering.",
-    ],
     tags: ["DBMS", "DSA · Java", "Elite"],
   },
 ];
@@ -130,15 +115,7 @@ export const Experience = () => {
                       <h4 className="text-base sm:text-lg font-semibold">{e.degree}</h4>
                       <span className="text-xs mono text-primary">{e.period}</span>
                     </div>
-                    <p className="text-sm text-muted-foreground mb-4">{e.school}</p>
-                    <ul className="space-y-2 text-sm text-muted-foreground">
-                      {e.points.map((p, j) => (
-                        <li key={j} className="flex gap-2">
-                          <span className="text-primary mt-1.5">▸</span>
-                          <span>{p}</span>
-                        </li>
-                      ))}
-                    </ul>
+                    <p className="text-sm text-muted-foreground">{e.school}</p>
                     <div className="flex flex-wrap gap-2 mt-4 pt-4 border-t border-border/50">
                       {e.tags.map((t) => (
                         <span key={t} className="text-[11px] mono px-2 py-1 rounded-md bg-primary/10 text-primary">
