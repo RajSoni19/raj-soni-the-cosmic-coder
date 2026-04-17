@@ -48,16 +48,16 @@ const education = [
 
 export const Experience = () => {
   return (
-    <section id="experience" className="py-28 relative">
+    <section id="experience" className="py-20 md:py-28 relative">
       <div className="container">
-        <div className="max-w-2xl mb-16 reveal">
+        <div className="max-w-2xl mb-10 md:mb-16 reveal">
           <p className="section-eyebrow">03 — Journey</p>
-          <h2 className="text-4xl lg:text-5xl font-bold mt-3 tracking-tight">
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold mt-3 tracking-tight">
             Where I've <span className="text-gradient">learned & built.</span>
           </h2>
         </div>
 
-        <div className="grid lg:grid-cols-5 gap-10">
+        <div className="grid lg:grid-cols-5 gap-8 lg:gap-10">
           {/* Work timeline */}
           <div className="lg:col-span-3 reveal">
             <div className="flex items-center gap-3 mb-8">

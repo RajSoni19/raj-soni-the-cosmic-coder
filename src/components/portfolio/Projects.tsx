@@ -26,12 +26,12 @@ const projects = [
 
 export const Projects = () => {
   return (
-    <section id="projects" className="py-28 relative">
+    <section id="projects" className="py-20 md:py-28 relative">
       <div className="container">
-        <div className="flex flex-wrap items-end justify-between gap-6 mb-16 reveal">
+        <div className="flex flex-wrap items-end justify-between gap-4 sm:gap-6 mb-10 md:mb-16 reveal">
           <div className="max-w-2xl">
             <p className="section-eyebrow">04 — Selected Work</p>
-            <h2 className="text-4xl lg:text-5xl font-bold mt-3 tracking-tight">
+            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold mt-3 tracking-tight">
               Projects I'm <span className="text-gradient">proud of.</span>
             </h2>
           </div>
@@ -51,14 +51,14 @@ export const Projects = () => {
               <div className="group relative glass-card overflow-hidden">
                 <div className={`absolute inset-0 bg-gradient-to-br ${p.accent} opacity-0 group-hover:opacity-100 transition-opacity duration-700`} />
 
-                <div className="relative grid md:grid-cols-12 gap-8 p-8 md:p-10">
+                <div className="relative grid md:grid-cols-12 gap-6 md:gap-8 p-6 sm:p-8 md:p-10">
                   {/* Left: visual */}
                   <div className="md:col-span-5">
                     <div className="relative aspect-[4/3] rounded-2xl overflow-hidden bg-gradient-to-br from-secondary to-background border border-border/50 grid-bg flex items-center justify-center">
                       <div className="absolute inset-0 bg-gradient-to-br from-primary/20 to-transparent" />
-                      <div className="relative text-center p-6">
-                        <Sparkles className="w-10 h-10 text-primary mx-auto mb-3 animate-float" />
-                        <div className="text-5xl md:text-6xl font-extrabold text-gradient">
+                      <div className="relative text-center p-4 sm:p-6">
+                        <Sparkles className="w-8 h-8 sm:w-10 sm:h-10 text-primary mx-auto mb-3 animate-float" />
+                        <div className="text-4xl sm:text-5xl md:text-6xl font-extrabold text-gradient break-words">
                           {p.name}
                         </div>
                         <div className="mono text-[10px] uppercase tracking-widest text-muted-foreground mt-3">
@@ -72,9 +72,9 @@ export const Projects = () => {
                   <div className="md:col-span-7 flex flex-col">
                     <div className="flex items-baseline gap-3 mb-3">
                       <span className="mono text-xs text-primary">0{i + 1}</span>
-                      <h3 className="text-3xl font-bold">{p.name}</h3>
+                      <h3 className="text-2xl sm:text-3xl font-bold">{p.name}</h3>
                     </div>
-                    <p className="text-muted-foreground leading-relaxed mb-5">{p.description}</p>
+                    <p className="text-sm sm:text-base text-muted-foreground leading-relaxed mb-5">{p.description}</p>
 
                     <div className="flex flex-wrap gap-2 mb-5">
                       {p.highlights.map((h) => (
