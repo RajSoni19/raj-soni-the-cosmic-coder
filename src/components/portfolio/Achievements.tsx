@@ -29,16 +29,16 @@ const items = [
 
 export const Achievements = () => {
   return (
-    <section id="achievements" className="py-28 relative">
+    <section id="achievements" className="py-20 md:py-28 relative">
       <div className="container">
-        <div className="max-w-2xl mb-16 reveal">
+        <div className="max-w-2xl mb-10 md:mb-16 reveal">
           <p className="section-eyebrow">05 — Achievements</p>
-          <h2 className="text-4xl lg:text-5xl font-bold mt-3 tracking-tight">
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold mt-3 tracking-tight">
             Recognition & <span className="text-gradient">awards.</span>
           </h2>
         </div>
 
-        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
           {items.map(({ Icon, rank, title, sub }, i) => (
             <div
               key={title}

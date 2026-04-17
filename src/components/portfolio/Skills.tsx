@@ -14,14 +14,14 @@ const marqueeItems = [
 
 export const Skills = () => {
   return (
-    <section id="skills" className="py-28 relative">
+    <section id="skills" className="py-20 md:py-28 relative">
       <div className="container">
-        <div className="max-w-2xl mb-16 reveal">
+        <div className="max-w-2xl mb-10 md:mb-16 reveal">
           <p className="section-eyebrow">02 — Tech Stack</p>
-          <h2 className="text-4xl lg:text-5xl font-bold mt-3 tracking-tight">
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold mt-3 tracking-tight">
             Tools I use to <span className="text-gradient">build the web.</span>
           </h2>
-          <p className="text-muted-foreground mt-4 text-lg">
+          <p className="text-muted-foreground mt-4 text-base sm:text-lg">
             A polyglot developer comfortable across the stack — from low-level data design to delightful interfaces.
           </p>
         </div>
@@ -48,12 +48,12 @@ export const Skills = () => {
         </div>
 
         {/* Marquee */}
-        <div className="mt-16 relative overflow-hidden py-6 reveal">
-          <div className="absolute inset-y-0 left-0 w-32 bg-gradient-to-r from-background to-transparent z-10" />
-          <div className="absolute inset-y-0 right-0 w-32 bg-gradient-to-l from-background to-transparent z-10" />
-          <div className="flex gap-8 animate-marquee whitespace-nowrap">
+        <div className="mt-12 md:mt-16 relative overflow-hidden py-6 reveal">
+          <div className="absolute inset-y-0 left-0 w-16 sm:w-32 bg-gradient-to-r from-background to-transparent z-10" />
+          <div className="absolute inset-y-0 right-0 w-16 sm:w-32 bg-gradient-to-l from-background to-transparent z-10" />
+          <div className="flex gap-6 sm:gap-8 animate-marquee whitespace-nowrap">
             {[...marqueeItems, ...marqueeItems].map((it, i) => (
-              <span key={i} className="text-2xl md:text-3xl font-bold mono text-muted-foreground/40 hover:text-primary transition-colors">
+              <span key={i} className="text-xl sm:text-2xl md:text-3xl font-bold mono text-muted-foreground/40 hover:text-primary transition-colors">
                 {it} <span className="text-primary/40 mx-2">✦</span>
               </span>
             ))}
