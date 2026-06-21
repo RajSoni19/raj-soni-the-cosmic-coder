@@ -29,12 +29,12 @@ const items = [
 
 export const Achievements = () => {
   return (
-    <section id="achievements" className="py-20 md:py-28 relative">
+    <section id="achievements" className="py-14 md:py-20 relative">
       <div className="container">
         <div className="max-w-2xl mb-10 md:mb-16 reveal">
           <p className="section-eyebrow">05 — Achievements</p>
           <h2 className="text-4xl sm:text-5xl lg:text-6xl mt-3 tracking-tight leading-[1.05]">
-            Recognition & <span className="serif italic text-gradient">awards.</span>
+Proof, not <span className="serif italic text-gradient">promises.</span>
           </h2>
         </div>
 

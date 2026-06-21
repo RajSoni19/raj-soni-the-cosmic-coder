@@ -1,25 +1,26 @@
 const skillGroups = [
   { title: "Languages", items: ["JavaScript", "TypeScript", "Java", "Python", "SQL"] },
-  { title: "Frontend", items: ["React.js", "Redux Toolkit", "Tailwind CSS", "HTML5", "CSS3", "Responsive UI"] },
-  { title: "Backend", items: ["Node.js", "Express.js", "FastAPI", "REST APIs", "Socket.IO", "JWT / OAuth"] },
+  { title: "Frontend", items: ["React.js", "Next.js", "Redux Toolkit", "Tailwind CSS", "HTML5", "CSS3", "Responsive UI"] },
+  { title: "Backend", items: ["Node.js", "Express.js", "Nest.js", "FastAPI", "REST APIs", "Socket.IO", "JWT / OAuth"] },
   { title: "Databases", items: ["MongoDB", "PostgreSQL", "Supabase"] },
   { title: "Cloud & DevOps", items: ["AWS", "Docker"] },
-  { title: "Tools", items: ["Git", "GitHub", "Postman"] },
+  { title: "Tools", items: ["Git", "GitHub", "GitLab", "Postman"] },
 ];
 
 const marqueeItems = [
-  "React", "Node.js", "TypeScript", "MongoDB", "PostgreSQL", "Express", "Socket.IO",
-  "FastAPI", "Tailwind", "AWS", "Docker", "Java", "Python", "Redux", "Supabase",
+  "React", "Next.js", "Node.js", "Nest.js", "TypeScript", "MongoDB", "PostgreSQL",
+  "Express", "Socket.IO", "FastAPI", "Tailwind", "AWS", "Docker", "Java", "Python",
+  "Redux", "Supabase", "GitLab",
 ];
 
 export const Skills = () => {
   return (
-    <section id="skills" className="py-20 md:py-28 relative">
+    <section id="skills" className="py-14 md:py-20 relative">
       <div className="container">
         <div className="max-w-2xl mb-10 md:mb-16 reveal">
           <p className="section-eyebrow">02 — Tech Stack</p>
           <h2 className="text-4xl sm:text-5xl lg:text-6xl mt-3 tracking-tight leading-[1.05]">
-            Tools I use to <span className="serif italic text-gradient">build the web.</span>
+The stack behind <span className="serif italic text-gradient">every build.</span>
           </h2>
           <p className="text-muted-foreground mt-4 text-base sm:text-lg">
             A polyglot developer comfortable across the stack — from low-level data design to delightful interfaces.

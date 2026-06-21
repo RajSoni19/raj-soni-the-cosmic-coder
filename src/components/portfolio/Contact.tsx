@@ -35,7 +35,7 @@ export const Contact = () => {
     );
 
     setTimeout(() => {
-      window.location.href = `mailto:rajsoniit@gmail.com?subject=${subject}&body=${body}`;
+      window.location.href = `mailto:rajsoniit19@gmail.com?subject=${subject}&body=${body}`;
       setSending(false);
       toast({
         title: "Opening your email app ✦",
@@ -46,7 +46,7 @@ export const Contact = () => {
   };
 
   return (
-    <section id="contact" className="py-20 md:py-28 relative">
+    <section id="contact" className="py-14 md:py-20 relative">
       <div className="container">
         <div className="relative glass-card p-6 sm:p-10 md:p-16 overflow-hidden reveal">
           <div className="absolute -top-20 -right-20 w-72 md:w-96 h-72 md:h-96 bg-primary/30 rounded-full blur-[120px]" />
@@ -55,18 +55,18 @@ export const Contact = () => {
           <div className="relative grid lg:grid-cols-2 gap-10 lg:gap-12 items-start">
             {/* Left — pitch + contact links */}
             <div>
-              <p className="section-eyebrow">06 — Let's Talk</p>
+              <p className="section-eyebrow">07 — Let's Talk</p>
               <h2 className="text-4xl sm:text-5xl md:text-6xl font-extrabold mt-4 tracking-tighter leading-[0.95]">
-                Have a project<br />
-                <span className="serif italic font-normal text-gradient">in mind?</span>
+                Let's build<br />
+                <span className="serif italic font-normal text-gradient">something great together.</span>
               </h2>
               <p className="text-muted-foreground text-base md:text-lg mt-6 max-w-md">
-                I'm currently open to full-time roles, internships and freelance collaborations. Drop a message — I usually reply within 24 hours.
+                I'm currently open to full-time roles and freelance collaborations. Drop a message — I usually reply within 24 hours.
               </p>
 
               <div className="space-y-3 mt-8">
                 {[
-                  { Icon: Mail, label: "Email", value: "rajsoniit@gmail.com", href: "mailto:rajsoniit@gmail.com" },
+                  { Icon: Mail, label: "Email", value: "rajsoniit19@gmail.com", href: "mailto:rajsoniit19@gmail.com" },
                   { Icon: Linkedin, label: "LinkedIn", value: "/in/raj-soni19", href: "https://www.linkedin.com/in/raj-soni19/" },
                   { Icon: Github, label: "GitHub", value: "@RajSoni19", href: "https://github.com/RajSoni19/" },
                   { Icon: MapPin, label: "Location", value: "Vadodara, India", href: "#" },
@@ -160,11 +160,6 @@ export const Contact = () => {
             </form>
           </div>
         </div>
-
-        <footer className="mt-12 md:mt-16 pt-8 border-t border-border/50 flex flex-wrap items-center justify-between gap-4 text-sm text-muted-foreground">
-          <p>© {new Date().getFullYear()} Raj Soni. Crafted with React, Tailwind & ✦ ambition.</p>
-          <p className="mono text-xs">Designed and built in Vadodara, India.</p>
-        </footer>
       </div>
     </section>
   );

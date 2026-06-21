@@ -5,9 +5,8 @@ const projects = [
     name: "PrepBridge",
     tag: "Featured · AI Platform",
     description:
-      "Full-stack AI placement preparation platform with real-time mock interviews powered by Socket.IO and intelligent feedback from Groq Llama 3.3 + Google Gemini. Features a FastAPI ML microservice for resume scoring and a complete JWT + OTP + OAuth auth system, built on a 3-tier SOLID architecture.",
+      " A full-stack placement-preparation platform (MERN + Socket.IO) where students track DSA/CS/Aptitude roadmaps, build streaks and badges, collaborate in an anonymous community, and analyze their resume against job descriptions via a FastAPI + Groq LLM microservice. Includes a full admin panel with moderation, company management, and analytics dashboards.",
     tech: ["React", "Node.js", "Express", "MongoDB", "Socket.IO", "FastAPI", "Groq AI", "Gemini"],
-    live: "https://prepbridge-pb4nax6yy-rajs-projects-585e61b7.vercel.app/",
     github: "https://github.com/RajSoni19/PrepBridge",
     accent: "from-purple-500/30 to-fuchsia-500/30",
     highlights: ["Real-time AI", "Resume Scoring", "OAuth + OTP"],
@@ -22,17 +21,27 @@ const projects = [
     accent: "from-indigo-500/30 to-purple-500/30",
     highlights: ["Real-time Stock", "Analytics", "Multi-tenant Ready"],
   },
+  {
+    name: "Meetzy",
+    tag: "Real-time · Video",
+    description:
+      "A real-time video conferencing application with multi-participant video calling, audio controls, screen sharing and an in-call chat system. Built with Next.js and peer-to-peer WebRTC streams, while Socket.IO powers signalling, meeting rooms and presence in real time.",
+    tech: ["Next.js", "WebRTC", "Socket.IO", "React", "Node.js"],
+    github: "https://github.com/RajSoni19/Meet",
+    accent: "from-sky-500/30 to-purple-500/30",
+    highlights: ["Video Calling", "Screen Sharing", "Live Chat", "Meeting Rooms"],
+  },
 ];
 
 export const Projects = () => {
   return (
-    <section id="projects" className="py-20 md:py-28 relative">
+    <section id="projects" className="py-14 md:py-20 relative">
       <div className="container">
         <div className="flex flex-wrap items-end justify-between gap-4 sm:gap-6 mb-10 md:mb-16 reveal">
           <div className="max-w-2xl">
             <p className="section-eyebrow">04 — Selected Work</p>
             <h2 className="text-4xl sm:text-5xl lg:text-6xl mt-3 tracking-tight leading-[1.05]">
-              Projects I'm <span className="serif italic text-gradient">proud of.</span>
+              Things I've <span className="serif italic text-gradient">shipped.</span>
             </h2>
           </div>
           <a
@@ -98,6 +107,7 @@ export const Projects = () => {
                           href={p.live}
                           target="_blank"
                           rel="noreferrer"
+                          data-cursor="Visit"
                           className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-gradient-primary text-primary-foreground text-sm font-medium btn-shine hover:scale-105 transition-transform"
                         >
                           Live Demo <ExternalLink className="w-4 h-4" />
@@ -107,6 +117,7 @@ export const Projects = () => {
                         href={p.github}
                         target="_blank"
                         rel="noreferrer"
+                        data-cursor="Code"
                         className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full glass hover:border-primary/50 text-sm font-medium transition-all"
                       >
                         Source Code <Github className="w-4 h-4" />

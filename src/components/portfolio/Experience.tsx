@@ -2,6 +2,20 @@ import { Briefcase, GraduationCap } from "lucide-react";
 
 const work = [
   {
+    role: "AI Full Stack Engineer",
+    company: "Cloudus Infotech Pvt. Ltd.",
+    location: "Full-time",
+    period: "Present",
+    current: true,
+    points: [
+      "Building AI-powered, full-stack products from the ground up — owning everything from database schema and API design to the final pixel of the UI.",
+      "Shipping LLM features into real product workflows using structured prompt engineering, guaranteeing reliable JSON outputs and graceful fallbacks.",
+      "Designing scalable Nest.js + Next.js services with secure authentication, real-time data and a clean, modular architecture teams can build on.",
+      "Collaborating directly with the team to turn product ideas into production releases on tight, iterative cycles.",
+    ],
+    tech: ["Next.js", "Nest.js", "React", "Node.js", "AI / LLMs", "TypeScript"],
+  },
+  {
     role: "Frontend Developer Intern",
     company: "Param Group of Companies",
     location: "Vadodara · Onsite",
@@ -32,28 +46,24 @@ const education = [
   {
     degree: "B.Tech — Information Technology",
     school: "Charusat University, Anand",
-    period: "2021 – 2025",
+    period: "2024 – 2027",
   },
   {
     degree: "Diploma — Information Technology",
-    school: "Parul University",
-    period: "2018 – 2021",
+    school: "Parul University · 🥇 Gold Medalist",
+    period: "2021 – 2024",
   },
-  {
-    degree: "Certifications",
-    school: "NPTEL — IIT / IISc Programme",
-    period: "Verified",
-  },
+ 
 ];
 
 export const Experience = () => {
   return (
-    <section id="experience" className="py-20 md:py-28 relative">
+    <section id="experience" className="py-14 md:py-20 relative">
       <div className="container">
         <div className="max-w-2xl mb-10 md:mb-16 reveal">
           <p className="section-eyebrow">03 — Journey</p>
           <h2 className="text-4xl sm:text-5xl lg:text-6xl mt-3 tracking-tight leading-[1.05]">
-            Where I've <span className="serif italic text-gradient">learned & built.</span>
+The road <span className="serif italic text-gradient">so far.</span>
           </h2>
         </div>
 
@@ -67,10 +77,21 @@ export const Experience = () => {
             <div className="relative pl-8 border-l border-border/60 space-y-8">
               {work.map((w, i) => (
                 <div key={i} className="relative">
-                  <span className="absolute -left-[34px] top-2 w-3 h-3 rounded-full bg-gradient-primary ring-4 ring-background" />
+                  <span className="absolute -left-[34px] top-2 w-3 h-3 rounded-full bg-gradient-primary ring-4 ring-background">
+                    {w.current && (
+                      <span className="absolute inset-0 rounded-full bg-primary animate-ping" />
+                    )}
+                  </span>
                   <div className="glass-card p-5 sm:p-6">
                     <div className="flex flex-wrap items-baseline justify-between gap-2 mb-1">
-                      <h4 className="text-base sm:text-lg font-semibold">{w.role}</h4>
+                      <h4 className="text-base sm:text-lg font-semibold flex items-center gap-2">
+                        {w.role}
+                        {w.current && (
+                          <span className="text-[10px] mono uppercase tracking-wider px-2 py-0.5 rounded-full bg-primary/15 text-primary border border-primary/30">
+                            Now
+                          </span>
+                        )}
+                      </h4>
                       <span className="text-xs mono text-primary">{w.period}</span>
                     </div>
                     <p className="text-sm text-muted-foreground mb-4">

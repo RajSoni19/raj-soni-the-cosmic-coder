@@ -6,6 +6,7 @@ const links = [
   { href: "#experience", label: "Experience" },
   { href: "#projects", label: "Work" },
   { href: "#achievements", label: "Awards" },
+  { href: "#profiles", label: "Profiles" },
   { href: "#contact", label: "Contact" },
 ];
 
@@ -36,7 +37,7 @@ export const Navbar = () => {
               RS
             </div>
             <span className="font-semibold tracking-tight hidden sm:block">
-              Raj<span className="text-primary">.</span>
+              Raj Soni<span className="text-primary">.</span>
             </span>
           </a>
 
@@ -54,13 +55,6 @@ export const Navbar = () => {
           </ul>
 
           <div className="hidden md:flex items-center gap-2">
-            <a
-              href="/raj-soni-resume.pdf"
-              download
-              className="inline-flex items-center gap-2 px-4 py-2 rounded-full glass text-sm font-medium hover:border-primary/50 transition-all"
-            >
-              Resume
-            </a>
             <a
               href="#contact"
               className="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-gradient-primary text-primary-foreground text-sm font-medium btn-shine hover:scale-105 transition-transform"

@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Edit(~/.claude/skills/playwright/**)",
+      "Bash(node ./_pwprobe.cjs)",
+      "Bash(node ./_pwcursor.cjs)",
+      "Bash(node ./_pwdbg.cjs)",
+      "Bash(node ./_pwverify.cjs)",
+      "Bash(netstat -ano)",
+      "Bash(node ./_pwe2e.cjs)",
+      "Bash(cd \"c:/Users/RAJ SONI/Desktop/raj-soni-the-cosmic-coder\" && echo \"=== public/ ===\" && ls -la public/ 2>/dev/null && echo \"=== resume pdf in public? ===\" && ls -la public/*.pdf 2>/dev/null || echo \"NO PDF in public/\" && echo \"=== resume on Desktop? ===\" && ls -la \"../\" | grep -i resume 2>/dev/null; ls -la \"$HOME/Desktop/\" 2>/dev/null | grep -i resume)",
+      "Read(//c/Users/RAJ SONI/Desktop/**)",
+      "Bash(xxd)",
+      "Bash(cd \"c:/Users/RAJ SONI/Desktop/raj-soni-the-cosmic-coder\" && cp \"$HOME/Desktop/Raj_Soni Resume.pdf\" public/raj-soni-resume.pdf && echo \"Copied. New size:\" && ls -la public/raj-soni-resume.pdf && head -c 8 public/raj-soni-resume.pdf)",
+      "Bash(node ./_pwfinal.cjs)"
+    ],
+    "additionalDirectories": [
+      "C:\\Users\\RAJ SONI\\Desktop"
+    ]
+  }
+}

@@ -1,8 +1,8 @@
 import { useEffect, useState } from "react";
-import { ArrowDown, Download, Github, Linkedin, Mail, MapPin } from "lucide-react";
+import { ArrowDown, Code2, Github, Linkedin, Mail, MapPin } from "lucide-react";
 import nebula from "@/assets/hero-nebula.jpg";
 
-const roles = ["Full Stack Developer", "MERN Specialist", "AI Builder", "Problem Solver"];
+const roles = ["Full Stack Developer", "Problem Solver","Software Developer"];
 
 export const Hero = () => {
   const [roleIdx, setRoleIdx] = useState(0);
@@ -55,7 +55,7 @@ export const Hero = () => {
                 Raj <span className="serif italic font-normal text-gradient animate-gradient">Soni.</span>
               </h1>
               <h2 className="text-xl sm:text-3xl lg:text-4xl font-light text-muted-foreground animate-fade-in" style={{ animationDelay: "0.3s" }}>
-                I build{" "}
+                I am{" "}
                 <span className="text-foreground font-medium">
                   {text}
                   <span className="animate-blink text-primary">|</span>
@@ -70,6 +70,7 @@ export const Hero = () => {
             <div className="flex flex-wrap gap-3 sm:gap-4 animate-fade-in" style={{ animationDelay: "0.5s" }}>
               <a
                 href="#projects"
+                data-cursor="View"
                 className="inline-flex items-center gap-2 px-5 sm:px-7 py-3 sm:py-3.5 rounded-full bg-gradient-primary text-primary-foreground text-sm sm:text-base font-semibold btn-shine hover:scale-105 transition-transform shadow-elegant"
               >
                 View My Work
@@ -81,24 +82,19 @@ export const Hero = () => {
               >
                 Get In Touch
               </a>
-              <a
-                href="/raj-soni-resume.pdf"
-                download
-                className="inline-flex items-center gap-2 px-5 sm:px-7 py-3 sm:py-3.5 rounded-full glass hover:border-primary/50 transition-all text-sm sm:text-base font-medium"
-              >
-                <Download className="w-4 h-4" />
-                Resume
-              </a>
             </div>
 
             <div className="flex items-center flex-wrap gap-4 sm:gap-6 pt-2 sm:pt-4 animate-fade-in" style={{ animationDelay: "0.6s" }}>
-              <a href="https://github.com/RajSoni19/" target="_blank" rel="noreferrer" className="text-muted-foreground hover:text-primary transition-colors hover:scale-110 inline-block">
+              <a href="https://github.com/RajSoni19/" target="_blank" rel="noreferrer" aria-label="GitHub" className="text-muted-foreground hover:text-primary transition-colors hover:scale-110 inline-block">
                 <Github className="w-5 h-5" />
               </a>
-              <a href="https://www.linkedin.com/in/raj-soni19/" target="_blank" rel="noreferrer" className="text-muted-foreground hover:text-primary transition-colors hover:scale-110 inline-block">
+              <a href="https://www.linkedin.com/in/raj-soni19/" target="_blank" rel="noreferrer" aria-label="LinkedIn" className="text-muted-foreground hover:text-primary transition-colors hover:scale-110 inline-block">
                 <Linkedin className="w-5 h-5" />
               </a>
-              <a href="mailto:rajsoniit@gmail.com" className="text-muted-foreground hover:text-primary transition-colors hover:scale-110 inline-block">
+              <a href="https://leetcode.com/u/rs4755524/" target="_blank" rel="noreferrer" aria-label="LeetCode" className="text-muted-foreground hover:text-primary transition-colors hover:scale-110 inline-block">
+                <Code2 className="w-5 h-5" />
+              </a>
+              <a href="mailto:rajsoniit19@gmail.com" aria-label="Email" className="text-muted-foreground hover:text-primary transition-colors hover:scale-110 inline-block">
                 <Mail className="w-5 h-5" />
               </a>
               <span className="h-4 w-px bg-border" />
@@ -124,10 +120,10 @@ export const Hero = () => {
                   <p className="text-foreground pl-3">raj_soni</p>
                   <p><span className="text-primary">$</span> <span className="text-muted-foreground">cat profile.json</span></p>
                   <pre className="pl-3 text-foreground/90 text-[11px] sm:text-xs">{`{
-  "role": "Full Stack Developer",
+  "role": "AI Full Stack Developer",
   "stack": ["React", "Node", "Mongo"],
   "focus": ["AI", "Real-time", "Scale"],
-  "education": "B.Tech IT '25",
+  "education": "B.Tech IT '27",
   "honors": "🥇 Gold Medalist"
 }`}</pre>
                   <p><span className="text-primary">$</span> <span className="text-muted-foreground">status</span></p>
