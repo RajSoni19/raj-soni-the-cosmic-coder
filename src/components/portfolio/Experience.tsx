@@ -18,7 +18,7 @@ const work = [
   {
     role: "Frontend Developer Intern",
     company: "Param Group of Companies",
-    location: "Vadodara · Onsite",
+    location: "Vadodara, Gujarat · Onsite",
     period: "May – Jun 2025",
     points: [
       "Built responsive React.js + Tailwind UIs for UChatGlobal & Param Academy.",

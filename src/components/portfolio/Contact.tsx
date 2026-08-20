@@ -61,7 +61,7 @@ export const Contact = () => {
                 <span className="serif italic font-normal text-gradient">something great together.</span>
               </h2>
               <p className="text-muted-foreground text-base md:text-lg mt-6 max-w-md">
-                I'm currently open to full-time roles and freelance collaborations. Drop a message — I usually reply within 24 hours.
+                Based in Vadodara, Gujarat, India — working with multinational clients across time zones. I'm currently open to full-time roles and freelance collaborations. Drop a message — I usually reply within 24 hours.
               </p>
 
               <div className="space-y-3 mt-8">
@@ -69,7 +69,7 @@ export const Contact = () => {
                   { Icon: Mail, label: "Email", value: "rajsoniit19@gmail.com", href: "mailto:rajsoniit19@gmail.com" },
                   { Icon: Linkedin, label: "LinkedIn", value: "/in/raj-soni19", href: "https://www.linkedin.com/in/raj-soni19/" },
                   { Icon: Github, label: "GitHub", value: "@RajSoni19", href: "https://github.com/RajSoni19/" },
-                  { Icon: MapPin, label: "Location", value: "Vadodara, India", href: "#" },
+                  { Icon: MapPin, label: "Location", value: "Vadodara, Gujarat, India · Remote worldwide", href: "#" },
                 ].map(({ Icon, label, value, href }) => (
                   <a
                     key={label}

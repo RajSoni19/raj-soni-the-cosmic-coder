@@ -99,7 +99,7 @@ export const Hero = () => {
               </a>
               <span className="h-4 w-px bg-border" />
               <span className="text-xs mono text-muted-foreground inline-flex items-center gap-1.5">
-                <MapPin className="w-3.5 h-3.5" /> Vadodara, IN
+                <MapPin className="w-3.5 h-3.5 shrink-0" /> Vadodara, Gujarat, India · Multinational clients
               </span>
             </div>
           </div>

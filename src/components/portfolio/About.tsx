@@ -28,7 +28,7 @@ export const About = () => {
               My journey started with a simple itch: I didn't just want to use software — I wanted to understand exactly how it worked, then build it better. That curiosity carried me from a <span className="text-foreground font-medium">gold-medal Diploma</span> to a <span className="text-foreground font-medium">B.Tech in IT at Charusat University</span>.
             </p>
             <p>
-              Today I work as an <span className="text-foreground font-medium">AI Full Stack Engineer at Cloudus Infotech</span>, shipping real, AI-powered products end to end. Along the way I've built <span className="text-foreground font-medium">PrepBridge</span>, an AI interview-prep engine, and <span className="text-foreground font-medium">Invenza</span>, an inventory SaaS running for a live client.
+              Today I work as an <span className="text-foreground font-medium">AI Full Stack Engineer at Cloudus Infotech</span> in <span className="text-foreground font-medium">Vadodara, Gujarat, India</span>, shipping real, AI-powered products end to end for <span className="text-foreground font-medium">multinational clients across India, the US and the Middle East</span>. Along the way I've built <span className="text-foreground font-medium">PrepBridge</span>, an AI interview-prep engine, and <span className="text-foreground font-medium">Invenza</span>, an inventory SaaS running for a live client.
             </p>
             <p>
               I move fast, sweat the details, and treat every project like it has my name on it — because it does. Hackathon wins, side projects, late-night refactors: it's all the same drive to <span className="text-foreground font-medium">build things people genuinely love to use</span>.
@@ -42,7 +42,7 @@ export const About = () => {
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 pt-4">
             <div className="flex items-center gap-3 p-3 rounded-xl glass">
               <MapPin className="w-4 h-4 text-primary shrink-0" />
-              <div className="text-xs mono text-muted-foreground">Vadodara, India</div>
+              <div className="text-xs mono text-muted-foreground">Vadodara, Gujarat, India</div>
             </div>
             <div className="flex items-center gap-3 p-3 rounded-xl glass">
               <GraduationCap className="w-4 h-4 text-primary shrink-0" />
