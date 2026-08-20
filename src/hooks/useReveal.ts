@@ -2,7 +2,6 @@ import { useEffect } from "react";
 
 export const useReveal = () => {
   useEffect(() => {
-    const els = document.querySelectorAll<HTMLElement>(".reveal");
     const io = new IntersectionObserver(
       (entries) => {
         entries.forEach((e) => {
@@ -14,7 +13,39 @@ export const useReveal = () => {
       },
       { threshold: 0.12, rootMargin: "0px 0px -40px 0px" }
     );
-    els.forEach((el) => io.observe(el));
-    return () => io.disconnect();
+
+    const observed = new WeakSet<Element>();
+    const observe = (root: ParentNode) => {
+      root.querySelectorAll<HTMLElement>(".reveal").forEach((el) => {
+        if (observed.has(el)) return;
+        observed.add(el);
+        io.observe(el);
+      });
+    };
+
+    observe(document);
+
+    // Sections are code-split, so they mount after this hook runs. Pick them up
+    // as their chunks resolve.
+    const mo = new MutationObserver((records) => {
+      records.forEach((r) => {
+        r.addedNodes.forEach((n) => {
+          if (n.nodeType === Node.ELEMENT_NODE) {
+            const el = n as HTMLElement;
+            if (el.classList.contains("reveal") && !observed.has(el)) {
+              observed.add(el);
+              io.observe(el);
+            }
+            observe(el);
+          }
+        });
+      });
+    });
+    mo.observe(document.body, { childList: true, subtree: true });
+
+    return () => {
+      mo.disconnect();
+      io.disconnect();
+    };
   }, []);
 };
