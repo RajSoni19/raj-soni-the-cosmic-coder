@@ -81,9 +81,9 @@ export const SplashScreen = () => {
 
         {/* Name */}
         <div className="text-center space-y-2 animate-fade-in">
-          <h1 className="text-3xl sm:text-4xl font-extrabold tracking-tighter">
+          <p className="text-3xl sm:text-4xl font-extrabold tracking-tighter">
             Raj <span className="text-gradient">Soni</span>
-          </h1>
+          </p>
           <p className="mono text-xs uppercase tracking-[0.4em] text-muted-foreground">
             Full Stack Developer
           </p>
