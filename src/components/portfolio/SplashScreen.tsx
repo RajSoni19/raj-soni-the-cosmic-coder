@@ -6,12 +6,15 @@ export const SplashScreen = () => {
   const [leaving, setLeaving] = useState(false);
 
   useEffect(() => {
-    if (sessionStorage.getItem("splash_seen")) {
+    const skip =
+      sessionStorage.getItem("splash_seen") ||
+      window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (skip) {
       setHidden(true);
       return;
     }
     const start = performance.now();
-    const duration = 2200;
+    const duration = 1300;
     let raf: number;
     const tick = (t: number) => {
       const p = Math.min(100, ((t - start) / duration) * 100);
@@ -22,7 +25,7 @@ export const SplashScreen = () => {
         setTimeout(() => {
           sessionStorage.setItem("splash_seen", "1");
           setHidden(true);
-        }, 900);
+        }, 500);
       }
     };
     raf = requestAnimationFrame(tick);
@@ -41,7 +44,7 @@ export const SplashScreen = () => {
 
   return (
     <div
-      className={`fixed inset-0 z-[100] flex items-center justify-center bg-background transition-all duration-700 ${
+      className={`fixed inset-0 z-[100] flex items-center justify-center bg-background transition-all duration-500 ${
         leaving ? "opacity-0 scale-110 pointer-events-none" : "opacity-100"
       }`}
       aria-hidden={leaving}

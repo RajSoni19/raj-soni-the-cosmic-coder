@@ -12,13 +12,22 @@
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <!-- Fonts load without blocking first paint; the noscript copy keeps them for JS-less clients. -->
     <link
-      rel="stylesheet"
+      rel="preload"
+      as="style"
       href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+      onload="this.onload=null;this.rel='stylesheet'"
     />
+    <noscript>
+      <link
+        rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+      />
+    </noscript>
 
-    <title>Raj Soni — Full Stack MERN &amp; AI Developer in Vadodara, Gujarat, India</title>
-    <meta name="description" content="Raj Soni — Full Stack Developer specializing in MERN, AI integrations and real-time apps. Based in Vadodara, Gujarat, India, building production software for multinational clients worldwide. Gold Medalist and hackathon winner." />
+    <title>Raj Soni — MERN &amp; AI Full Stack Developer in Vadodara</title>
+    <meta name="description" content="Raj Soni — Full Stack MERN &amp; AI developer in Vadodara, Gujarat, India. Production-ready web apps, AI features and real-time systems for global clients." />
     <meta name="author" content="Raj Soni" />
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
     <link rel="canonical" href="https://www.rajsoni.me/" />
