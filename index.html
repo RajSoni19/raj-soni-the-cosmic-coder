@@ -1,11 +1,13 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-IN">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="icon" href="/favicon.ico" sizes="48x48" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" sizes="any" />
-    <link rel="icon" type="image/png" href="/favicon-32.png" sizes="32x32" />
+    <!-- Google's favicon crawler wants a 48px-multiple square; .ico first, then 48px multiples. -->
+    <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" />
+    <link rel="icon" type="image/png" href="/favicon-96.png" sizes="96x96" />
+    <link rel="icon" type="image/png" href="/favicon-192.png" sizes="192x192" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180" />
     <link rel="manifest" href="/site.webmanifest" />
     <meta name="theme-color" content="#100819" />
@@ -75,8 +77,33 @@
                 "addressLocality": "Vadodara",
                 "addressRegion": "Gujarat",
                 "addressCountry": "IN"
+              },
+              "geo": {
+                "@type": "GeoCoordinates",
+                "latitude": 22.3072,
+                "longitude": 73.1812
               }
             },
+            "hasOccupation": {
+              "@type": "Occupation",
+              "name": "Full Stack Developer",
+              "occupationalCategory": "15-1254.00 Web Developers",
+              "occupationLocation": {
+                "@type": "City",
+                "name": "Vadodara",
+                "containedInPlace": {
+                  "@type": "AdministrativeArea",
+                  "name": "Gujarat, India"
+                }
+              },
+              "skills": "MERN stack, React, Next.js, Node.js, Nest.js, MongoDB, PostgreSQL, AI and LLM integration, real-time systems"
+            },
+            "areaServed": [
+              { "@type": "City", "name": "Vadodara" },
+              { "@type": "AdministrativeArea", "name": "Gujarat" },
+              { "@type": "Country", "name": "India" },
+              { "@type": "Place", "name": "Worldwide (remote)" }
+            ],
             "nationality": { "@type": "Country", "name": "India" },
             "knowsLanguage": ["English", "Hindi", "Gujarati"],
             "knowsAbout": [
@@ -153,18 +180,138 @@
   <body>
     <div id="root"></div>
     <noscript>
-      <h1>Raj Soni — Full Stack Developer</h1>
+      <h1>Raj Soni — Full Stack MERN &amp; AI Developer in Vadodara, Gujarat, India</h1>
       <p>
-        Full Stack Developer specializing in the MERN stack, AI integrations and real-time
-        applications, working with multinational clients. Gold Medalist and hackathon winner based in
-        Vadodara, Gujarat, India.
+        I am Raj Soni, a Full Stack Developer based in Vadodara, Gujarat, India, working with
+        multinational clients across India, the United States and the Middle East. I craft end-to-end
+        web experiences with the MERN stack and AI — from scalable backends to pixel-perfect
+        interfaces — turning complex ideas into elegant, production-ready products. I currently work
+        as an AI Full Stack Engineer at Cloudus Infotech Pvt. Ltd., and I am available for full-time
+        roles and freelance web development projects in Vadodara, across Gujarat, anywhere in India,
+        and remotely worldwide.
       </p>
+
+      <h2>About Raj Soni</h2>
       <p>
-        This portfolio requires JavaScript. You can still reach me on
-        <a href="https://github.com/RajSoni19">GitHub</a> or
-        <a href="https://www.linkedin.com/in/raj-soni19/">LinkedIn</a>, or view my
+        My journey started with a simple itch: I did not just want to use software — I wanted to
+        understand exactly how it worked, and then build it better. That curiosity carried me from a
+        gold-medal Diploma in Information Technology at Parul University, Vadodara, to a B.Tech in
+        Information Technology at Charusat University, Anand, Gujarat. Today I ship real, AI-powered
+        products end to end: owning database schema and API design, the service layer, and the final
+        pixel of the interface. I move fast, sweat the details, and treat every project like it has my
+        name on it — because it does. Hackathon wins, side projects and late-night refactors are all
+        the same drive to build things people genuinely love to use.
+      </p>
+
+      <h2>Technical Skills</h2>
+      <ul>
+        <li><strong>Languages:</strong> JavaScript, TypeScript, Java, Python, SQL</li>
+        <li>
+          <strong>Frontend:</strong> React.js, Next.js, Redux Toolkit, Tailwind CSS, HTML5, CSS3,
+          responsive and accessible UI engineering
+        </li>
+        <li>
+          <strong>Backend:</strong> Node.js, Express.js, Nest.js, FastAPI, REST APIs, Socket.IO,
+          JWT and OAuth authentication
+        </li>
+        <li><strong>Databases:</strong> MongoDB, PostgreSQL, Supabase</li>
+        <li><strong>Cloud &amp; DevOps:</strong> AWS, Docker</li>
+        <li><strong>Tools:</strong> Git, GitHub, GitLab, Postman</li>
+        <li>
+          <strong>AI Engineering:</strong> LLM integration, structured prompt engineering, reliable
+          JSON output contracts, retrieval workflows and graceful model fallbacks
+        </li>
+      </ul>
+
+      <h2>Work Experience</h2>
+      <h3>AI Full Stack Engineer — Cloudus Infotech Pvt. Ltd. (Present)</h3>
+      <p>
+        Building AI-powered, full-stack products from the ground up, owning everything from database
+        schema and API design to the final pixel of the UI. Shipping LLM features into real product
+        workflows using structured prompt engineering that guarantees reliable JSON outputs and
+        graceful fallbacks. Designing scalable Nest.js and Next.js services with secure
+        authentication, real-time data, and a clean modular architecture teams can build on, and
+        collaborating directly with the team to turn product ideas into production releases on tight,
+        iterative cycles.
+      </p>
+      <h3>Frontend Developer Intern — Param Group of Companies, Vadodara, Gujarat (May – Jun 2025)</h3>
+      <p>
+        Built responsive React.js and Tailwind CSS interfaces for UChatGlobal and Param Academy.
+        Designed dashboard, SMS analytics and campaign management interfaces, implemented robust form
+        validation with Formik and Yup, and developed the Classroom, Batches and Streams modules of
+        the student portal.
+      </p>
+      <h3>Teaching Intern — Coding Jr (Dec 2022 – Mar 2023)</h3>
+      <p>
+        Mentored more than 80 students in programming fundamentals and Java, designed a structured
+        curriculum that improved comprehension by 75%, and facilitated collaborative coding exercises
+        across diverse groups.
+      </p>
+
+      <h2>Selected Projects</h2>
+      <h3>PrepBridge — AI Placement Preparation Platform</h3>
+      <p>
+        A full-stack placement-preparation platform built with the MERN stack and Socket.IO, where
+        students track DSA, Computer Science and Aptitude roadmaps, build streaks and badges,
+        collaborate in an anonymous community, and analyse their resume against a job description
+        through a FastAPI and Groq LLM microservice. It includes a complete admin panel with
+        moderation, company management and analytics dashboards. Technologies: React, Node.js,
+        Express, MongoDB, Socket.IO, FastAPI, Groq AI, Gemini, OAuth and OTP authentication.
+      </p>
+      <h3>Invenza — Enterprise Inventory Management SaaS</h3>
+      <p>
+        An enterprise-grade inventory management SaaS built on the PERN stack, running for a live
+        client. It offers real-time stock tracking with low-stock alerts, advanced search and
+        filtering, and an analytics dashboard. PostgreSQL via Supabase replaces the fragile manual
+        stock sheets that growing businesses outgrow. Technologies: React, Node.js, Express,
+        PostgreSQL, Supabase.
+      </p>
+      <h3>Meetzy — Real-Time Video Conferencing</h3>
+      <p>
+        A real-time video conferencing application with multi-participant video calling, audio
+        controls, screen sharing and in-call chat. Built with Next.js and peer-to-peer WebRTC
+        streams, while Socket.IO powers signalling, meeting rooms and live presence. Technologies:
+        Next.js, WebRTC, Socket.IO, React, Node.js.
+      </p>
+
+      <h2>Achievements &amp; Awards</h2>
+      <ul>
+        <li>Gold Medalist — Diploma in Information Technology, Parul University, Vadodara (highest academic honour)</li>
+        <li>1st Place — Techno Tesla 1.0, National Level Technical Competition</li>
+        <li>Top 50 of 800+ participants — Odoo Hackathon, national level</li>
+        <li>Top 10 — Nexthon Hackathon, GCET</li>
+      </ul>
+
+      <h2>Education</h2>
+      <ul>
+        <li>B.Tech in Information Technology — Charusat University, Anand, Gujarat (2024 – 2027)</li>
+        <li>Diploma in Information Technology — Parul University, Vadodara, Gujarat (Gold Medalist)</li>
+      </ul>
+
+      <h2>Full Stack Development Services in Vadodara, Gujarat</h2>
+      <p>
+        I take products from an empty repository to a deployed, monitored release. For clients in
+        Vadodara, across Gujarat, throughout India and remote teams worldwide, that typically means
+        full stack web application development on the MERN and PERN stacks, Next.js and Nest.js
+        service architecture, AI and LLM feature integration, real-time systems built on Socket.IO
+        and WebRTC, REST API design, authentication and authorisation flows, PostgreSQL and MongoDB
+        data modelling, admin dashboards with analytics, and the performance, accessibility and SEO
+        work that decides whether a product is genuinely usable. Whether the engagement is a
+        greenfield SaaS build, a rescue of a stalled codebase, or an AI capability bolted onto an
+        existing product, the deliverable is the same: software that holds up in production.
+      </p>
+
+      <h2>Contact Raj Soni</h2>
+      <p>
+        Based in Vadodara, Gujarat, India and working with multinational clients across time zones. I
+        am open to full-time roles and freelance collaborations and usually reply within 24 hours.
+        Email <a href="mailto:rajsoniit19@gmail.com">rajsoniit19@gmail.com</a>, connect on
+        <a href="https://www.linkedin.com/in/raj-soni19/">LinkedIn</a>, browse my code on
+        <a href="https://github.com/RajSoni19">GitHub</a>, see my problem solving on
+        <a href="https://leetcode.com/u/rs4755524/">LeetCode</a>, or download my
         <a href="/raj-soni-resume.pdf">resume</a>.
       </p>
+      <p>This portfolio is an interactive experience and works best with JavaScript enabled.</p>
     </noscript>
     <script type="module" src="/src/main.tsx"></script>
   </body>
