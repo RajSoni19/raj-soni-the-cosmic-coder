@@ -1,6 +1,28 @@
-import { ExternalLink, Github, Sparkles } from "lucide-react";
+import { ExternalLink, Github, Lock, Sparkles } from "lucide-react";
 
-const projects = [
+type Project = {
+  name: string;
+  tag: string;
+  description: string;
+  tech: string[];
+  highlights: string[];
+  accent: string;
+  github?: string;
+  live?: string;
+  role?: string;
+};
+
+const projects: Project[] = [
+  {
+    name: "VET THE VAT",
+    tag: "Freelance · UK Client SaaS",
+    role: "Sole full-stack developer, end to end",
+    description:
+      "A VAT and purchasing SaaS for UK small businesses, built for a UK client. Owners scan a PDF or photo of an invoice and Gemini reads the supplier, dates, line items and VAT, with Tesseract OCR as a fallback. Bank statements are matched to invoices, UK VAT numbers are validated with a one-click link to HMRC's official checker, supplier prices are compared across invoices, and accountant-ready Excel and PDF reports export by period. Each company's data is isolated with PostgreSQL row-level security, with team roles, Stripe subscriptions and a platform admin console.",
+    tech: ["Next.js", "React", "TypeScript", "PostgreSQL", "Gemini AI", "Tesseract.js", "Stripe", "Tailwind CSS", "Docker"],
+    accent: "from-emerald-500/30 to-purple-500/30",
+    highlights: ["AI Invoice Extraction", "Bank Matching", "Row-Level Security", "Stripe Billing"],
+  },
   {
     name: "PrepBridge",
     tag: "Featured · AI Platform",
@@ -20,16 +42,6 @@ const projects = [
     github: "https://github.com/RajSoni19/Inventory-Management-System",
     accent: "from-indigo-500/30 to-purple-500/30",
     highlights: ["Real-time Stock", "Analytics", "Multi-tenant Ready"],
-  },
-  {
-    name: "Meetzy",
-    tag: "Real-time · Video",
-    description:
-      "A real-time video conferencing application with multi-participant video calling, audio controls, screen sharing and an in-call chat system. Built with Next.js and peer-to-peer WebRTC streams, while Socket.IO powers signalling, meeting rooms and presence in real time.",
-    tech: ["Next.js", "WebRTC", "Socket.IO", "React", "Node.js"],
-    github: "https://github.com/RajSoni19/Meet",
-    accent: "from-sky-500/30 to-purple-500/30",
-    highlights: ["Video Calling", "Screen Sharing", "Live Chat", "Meeting Rooms"],
   },
 ];
 
@@ -83,6 +95,9 @@ export const Projects = () => {
                       <span className="mono text-xs text-primary">0{i + 1}</span>
                       <h3 className="text-2xl sm:text-3xl font-bold">{p.name}</h3>
                     </div>
+                    {p.role && (
+                      <p className="mono text-xs uppercase tracking-wider text-primary/80 mb-3">{p.role}</p>
+                    )}
                     <p className="text-sm sm:text-base text-muted-foreground leading-relaxed mb-5">{p.description}</p>
 
                     <div className="flex flex-wrap gap-2 mb-5">
@@ -113,15 +128,21 @@ export const Projects = () => {
                           Live Demo <ExternalLink className="w-4 h-4" />
                         </a>
                       )}
-                      <a
-                        href={p.github}
-                        target="_blank"
-                        rel="noreferrer"
-                        data-cursor="Code"
-                        className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full glass hover:border-primary/50 text-sm font-medium transition-all"
-                      >
-                        Source Code <Github className="w-4 h-4" />
-                      </a>
+                      {p.github ? (
+                        <a
+                          href={p.github}
+                          target="_blank"
+                          rel="noreferrer"
+                          data-cursor="Code"
+                          className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full glass hover:border-primary/50 text-sm font-medium transition-all"
+                        >
+                          Source Code <Github className="w-4 h-4" />
+                        </a>
+                      ) : (
+                        <span className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full glass text-sm font-medium text-muted-foreground">
+                          Client project · private code <Lock className="w-4 h-4" />
+                        </span>
+                      )}
                     </div>
                   </div>
                 </div>
