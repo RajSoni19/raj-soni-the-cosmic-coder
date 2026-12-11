@@ -16,6 +16,19 @@ const work = [
     tech: ["Next.js", "Nest.js", "React", "Node.js", "AI / LLMs", "TypeScript"],
   },
   {
+    role: "Freelance Full Stack Developer",
+    company: "VET THE VAT (UK client)",
+    location: "Remote",
+    period: "2026",
+    points: [
+      "Built VET THE VAT end to end as the sole developer: a VAT and purchasing SaaS for UK small businesses, from database design to the final UI.",
+      "Shipped AI invoice and bank-statement extraction with Gemini structured outputs, a model fallback and Tesseract OCR for scanned documents.",
+      "Designed multi-tenant PostgreSQL with row-level security, custom authentication, team roles and Stripe subscription billing.",
+      "Delivered bank payment matching, UK VAT number validation, supplier price comparison and Excel/PDF VAT reports.",
+    ],
+    tech: ["Next.js", "TypeScript", "PostgreSQL", "Gemini AI", "Stripe", "Docker"],
+  },
+  {
     role: "Frontend Developer Intern",
     company: "Param Group of Companies",
     location: "Vadodara, Gujarat · Onsite",
