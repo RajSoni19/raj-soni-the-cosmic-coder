@@ -43,16 +43,6 @@ const projects: Project[] = [
     accent: "from-indigo-500/30 to-purple-500/30",
     highlights: ["Real-time Stock", "Analytics", "Multi-tenant Ready"],
   },
-  {
-    name: "Meetzy",
-    tag: "Real-time · Video",
-    description:
-      "A real-time video conferencing application with multi-participant video calling, audio controls, screen sharing and an in-call chat system. Built with Next.js and peer-to-peer WebRTC streams, while Socket.IO powers signalling, meeting rooms and presence in real time.",
-    tech: ["Next.js", "WebRTC", "Socket.IO", "React", "Node.js"],
-    github: "https://github.com/RajSoni19/Meet",
-    accent: "from-sky-500/30 to-purple-500/30",
-    highlights: ["Video Calling", "Screen Sharing", "Live Chat", "Meeting Rooms"],
-  },
 ];
 
 export const Projects = () => {
