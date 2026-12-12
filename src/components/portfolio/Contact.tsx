@@ -69,25 +69,39 @@ export const Contact = () => {
                   { Icon: Mail, label: "Email", value: "rajsoniit19@gmail.com", href: "mailto:rajsoniit19@gmail.com" },
                   { Icon: Linkedin, label: "LinkedIn", value: "/in/raj-soni19", href: "https://www.linkedin.com/in/raj-soni19/" },
                   { Icon: Github, label: "GitHub", value: "@RajSoni19", href: "https://github.com/RajSoni19/" },
-                  { Icon: MapPin, label: "Location", value: "Vadodara, Gujarat, India · Remote worldwide", href: "#" },
-                ].map(({ Icon, label, value, href }) => (
-                  <a
-                    key={label}
-                    href={href}
-                    target={href.startsWith("http") ? "_blank" : undefined}
-                    rel="noreferrer"
-                    className="group flex items-center gap-4 p-4 rounded-2xl glass hover:border-primary/50 transition-all"
-                  >
-                    <div className="w-11 h-11 rounded-xl bg-primary/10 flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-primary-foreground transition-all shrink-0">
-                      <Icon className="w-5 h-5" />
+                  { Icon: MapPin, label: "Location", value: "Vadodara, Gujarat, India · Remote worldwide" },
+                ].map(({ Icon, label, value, href }) => {
+                  const cls = "group flex items-center gap-4 p-4 rounded-2xl glass hover:border-primary/50 transition-all";
+                  const content = (
+                    <>
+                      <div className="w-11 h-11 rounded-xl bg-primary/10 flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-primary-foreground transition-all shrink-0">
+                        <Icon className="w-5 h-5" />
+                      </div>
+                      <div className="flex-1 min-w-0">
+                        <div className="text-[10px] mono uppercase tracking-wider text-muted-foreground">{label}</div>
+                        <div className="font-medium truncate text-sm">{value}</div>
+                      </div>
+                      {href && (
+                        <ArrowUpRight className="w-4 h-4 text-muted-foreground group-hover:text-primary group-hover:-translate-y-0.5 group-hover:translate-x-0.5 transition-all shrink-0" />
+                      )}
+                    </>
+                  );
+                  return href ? (
+                    <a
+                      key={label}
+                      href={href}
+                      target={href.startsWith("http") ? "_blank" : undefined}
+                      rel="noreferrer"
+                      className={cls}
+                    >
+                      {content}
+                    </a>
+                  ) : (
+                    <div key={label} className={cls}>
+                      {content}
                     </div>
-                    <div className="flex-1 min-w-0">
-                      <div className="text-[10px] mono uppercase tracking-wider text-muted-foreground">{label}</div>
-                      <div className="font-medium truncate text-sm">{value}</div>
-                    </div>
-                    <ArrowUpRight className="w-4 h-4 text-muted-foreground group-hover:text-primary group-hover:-translate-y-0.5 group-hover:translate-x-0.5 transition-all shrink-0" />
-                  </a>
-                ))}
+                  );
+                })}
               </div>
             </div>
 
