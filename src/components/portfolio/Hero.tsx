@@ -44,7 +44,7 @@ export const Hero = () => {
                 <span className="absolute inset-0 rounded-full bg-primary animate-ping opacity-75" />
                 <span className="relative rounded-full w-2 h-2 bg-primary" />
               </span>
-              <span className="text-xs mono text-muted-foreground">Available for opportunities</span>
+              <span className="text-xs mono text-muted-foreground">Open to freelance projects &amp; full-time roles</span>
             </div>
 
             <div className="space-y-4">
@@ -121,7 +121,7 @@ export const Hero = () => {
                   <p><span className="text-primary">$</span> <span className="text-muted-foreground">cat profile.json</span></p>
                   <pre className="pl-3 text-foreground/90 text-[11px] sm:text-xs">{`{
   "role": "AI Full Stack Developer",
-  "stack": ["React", "Node", "Mongo"],
+  "stack": ["Next.js", "NestJS", "PostgreSQL"],
   "focus": ["AI", "Real-time", "Scale"],
   "education": "B.Tech IT '27",
   "honors": "🥇 Gold Medalist"

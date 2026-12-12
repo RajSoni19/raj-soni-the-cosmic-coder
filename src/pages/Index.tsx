@@ -43,9 +43,9 @@ const Index = () => {
         <Hero />
         <Suspense fallback={null}>
           <About />
-          <Skills />
-          <Experience />
           <Projects />
+          <Experience />
+          <Skills />
           <Achievements />
           <CodingProfiles />
           <Contact />

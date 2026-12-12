@@ -18,7 +18,7 @@ export const Skills = () => {
     <section id="skills" className="py-14 md:py-20 relative">
       <div className="container">
         <div className="max-w-2xl mb-10 md:mb-16 reveal">
-          <p className="section-eyebrow">02 — Tech Stack</p>
+          <p className="section-eyebrow">04 — Tech Stack</p>
           <h2 className="text-4xl sm:text-5xl lg:text-6xl mt-3 tracking-tight leading-[1.05]">
 The stack behind <span className="serif italic text-gradient">every build.</span>
           </h2>
