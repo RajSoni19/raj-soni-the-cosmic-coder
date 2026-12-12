@@ -10,6 +10,7 @@ type Project = {
   github?: string;
   live?: string;
   role?: string;
+  privateLabel?: string;
 };
 
 const projects: Project[] = [
@@ -18,30 +19,33 @@ const projects: Project[] = [
     tag: "Freelance · UK Client SaaS",
     role: "Sole full-stack developer, end to end",
     description:
-      "A VAT and purchasing SaaS for UK small businesses, built for a UK client. Owners scan a PDF or photo of an invoice and Gemini reads the supplier, dates, line items and VAT, with Tesseract OCR as a fallback. Bank statements are matched to invoices, UK VAT numbers are validated with a one-click link to HMRC's official checker, supplier prices are compared across invoices, and accountant-ready Excel and PDF reports export by period. Each company's data is isolated with PostgreSQL row-level security, with team roles, Stripe subscriptions and a platform admin console.",
+      "A VAT and purchasing SaaS for UK businesses, built for a UK client and live in production. Owners scan a PDF or photo of an invoice and Gemini reads the supplier, dates, line items and VAT, with Tesseract OCR as a fallback. Bank statements are matched to invoices, UK VAT numbers are validated with a one-click link to HMRC's official checker, supplier prices are compared across invoices, and accountant-ready Excel and PDF reports export by period. Each company's data is isolated with PostgreSQL row-level security, with team roles, Stripe subscriptions and a platform admin console.",
     tech: ["Next.js", "React", "TypeScript", "PostgreSQL", "Gemini AI", "Tesseract.js", "Stripe", "Tailwind CSS", "Docker"],
+    live: "https://vet-thevat.vercel.app/",
     accent: "from-emerald-500/30 to-purple-500/30",
     highlights: ["AI Invoice Extraction", "Bank Matching", "Row-Level Security", "Stripe Billing"],
+  },
+  {
+    name: "Livio",
+    tag: "Company Project · Live on Android",
+    role: "Backend developer (NestJS) at Cloudus Infotech",
+    description:
+      "A live random video-chat app on Google Play, used by people around the world. Users tap once to meet someone new in a 1-on-1 video call, filter matches by gender and country, watch and host live streams, chat with 100+ AI characters, and send gifts with in-app coins. I work on the NestJS backend behind the app: real-time matchmaking, live streaming, AI chat, in-app coin purchases and the APIs for the admin panel.",
+    tech: ["NestJS", "TypeScript", "Node.js", "Socket.IO", "WebRTC", "REST APIs"],
+    live: "https://livioapp.live/",
+    privateLabel: "Company project · private code",
+    accent: "from-sky-500/30 to-purple-500/30",
+    highlights: ["Live Product", "Real-time Matching", "Live Streaming", "AI Chat"],
   },
   {
     name: "PrepBridge",
     tag: "Featured · AI Platform",
     description:
-      " A full-stack placement-preparation platform (MERN + Socket.IO) where students track DSA/CS/Aptitude roadmaps, build streaks and badges, collaborate in an anonymous community, and analyze their resume against job descriptions via a FastAPI + Groq LLM microservice. Includes a full admin panel with moderation, company management, and analytics dashboards.",
+      "A full-stack placement-preparation platform (MERN + Socket.IO) where students track DSA/CS/Aptitude roadmaps, build streaks and badges, collaborate in an anonymous community, and analyze their resume against job descriptions via a FastAPI + Groq LLM microservice. Includes a full admin panel with moderation, company management, and analytics dashboards.",
     tech: ["React", "Node.js", "Express", "MongoDB", "Socket.IO", "FastAPI", "Groq AI", "Gemini"],
     github: "https://github.com/RajSoni19/PrepBridge",
     accent: "from-purple-500/30 to-fuchsia-500/30",
     highlights: ["Real-time AI", "Resume Scoring", "OAuth + OTP"],
-  },
-  {
-    name: "Invenza",
-    tag: "Enterprise · SaaS",
-    description:
-      "An enterprise-grade inventory management SaaS built on the PERN stack. Real-time stock tracking with low-stock alerts, advanced search & filter, and an analytics dashboard. PostgreSQL via Supabase replaces fragile manual stock sheets for growing businesses.",
-    tech: ["React", "Node.js", "Express", "PostgreSQL", "Supabase"],
-    github: "https://github.com/RajSoni19/Inventory-Management-System",
-    accent: "from-indigo-500/30 to-purple-500/30",
-    highlights: ["Real-time Stock", "Analytics", "Multi-tenant Ready"],
   },
 ];
 
@@ -51,7 +55,7 @@ export const Projects = () => {
       <div className="container">
         <div className="flex flex-wrap items-end justify-between gap-4 sm:gap-6 mb-10 md:mb-16 reveal">
           <div className="max-w-2xl">
-            <p className="section-eyebrow">04 — Selected Work</p>
+            <p className="section-eyebrow">02 — Selected Work</p>
             <h2 className="text-4xl sm:text-5xl lg:text-6xl mt-3 tracking-tight leading-[1.05]">
               Things I've <span className="serif italic text-gradient">shipped.</span>
             </h2>
@@ -94,6 +98,12 @@ export const Projects = () => {
                     <div className="flex items-baseline gap-3 mb-3">
                       <span className="mono text-xs text-primary">0{i + 1}</span>
                       <h3 className="text-2xl sm:text-3xl font-bold">{p.name}</h3>
+                      {p.live && (
+                        <span className="inline-flex items-center gap-1.5 self-center px-2.5 py-0.5 rounded-full text-[10px] mono uppercase tracking-wider bg-emerald-500/10 text-emerald-400 border border-emerald-500/30">
+                          <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
+                          Live
+                        </span>
+                      )}
                     </div>
                     {p.role && (
                       <p className="mono text-xs uppercase tracking-wider text-primary/80 mb-3">{p.role}</p>
@@ -125,7 +135,7 @@ export const Projects = () => {
                           data-cursor="Visit"
                           className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-gradient-primary text-primary-foreground text-sm font-medium btn-shine hover:scale-105 transition-transform"
                         >
-                          Live Demo <ExternalLink className="w-4 h-4" />
+                          Visit Live Site <ExternalLink className="w-4 h-4" />
                         </a>
                       )}
                       {p.github ? (
@@ -140,7 +150,7 @@ export const Projects = () => {
                         </a>
                       ) : (
                         <span className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full glass text-sm font-medium text-muted-foreground">
-                          Client project · private code <Lock className="w-4 h-4" />
+                          {p.privateLabel ?? "Client project · private code"} <Lock className="w-4 h-4" />
                         </span>
                       )}
                     </div>
