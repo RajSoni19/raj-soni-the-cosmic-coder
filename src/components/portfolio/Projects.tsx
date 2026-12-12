@@ -27,15 +27,15 @@ const projects: Project[] = [
   },
   {
     name: "Livio",
-    tag: "Company Project · Live on Android",
+    tag: "Company Project · 30K+ Users",
     role: "Backend developer (NestJS) at Cloudus Infotech",
     description:
-      "A live random video-chat app on Google Play, used by people around the world. Users tap once to meet someone new in a 1-on-1 video call, filter matches by gender and country, watch and host live streams, chat with 100+ AI characters, and send gifts with in-app coins. I work on the NestJS backend behind the app: real-time matchmaking, live streaming, AI chat, in-app coin purchases and the APIs for the admin panel.",
-    tech: ["NestJS", "TypeScript", "Node.js", "Socket.IO", "WebRTC", "REST APIs"],
+      "A live random video-chat app with 30K+ users, 10K+ Google Play downloads and 150+ new users joining every day. Users tap once to meet someone new in a 1-on-1 video call, filter matches by gender and country, watch and host live streams, chat with 100+ AI characters, and send gifts with in-app coins. I work on the NestJS backend behind the app: real-time matchmaking, live streaming, AI chat, in-app coin purchases and the APIs for the admin panel.",
+    tech: ["NestJS", "TypeScript", "Socket.IO", "WebRTC", "MySQL", "Redis", "Gemini AI"],
     live: "https://livioapp.live/",
     privateLabel: "Company project · private code",
     accent: "from-sky-500/30 to-purple-500/30",
-    highlights: ["Live Product", "Real-time Matching", "Live Streaming", "AI Chat"],
+    highlights: ["30K+ Users", "10K+ Downloads", "Real-time Matching", "AI Chat"],
   },
   {
     name: "PrepBridge",
